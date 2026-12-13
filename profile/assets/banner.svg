@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="StoneSong Inn: open tools for the gaming table">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14121f"/><stop offset=".65" stop-color="#2d2336"/><stop offset="1" stop-color="#5a3a34"/>
+    </linearGradient>
+    <radialGradient id="moonglow"><stop offset="0" stop-color="#f6e2b5" stop-opacity=".35"/><stop offset="1" stop-color="#f6e2b5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="hearth"><stop offset="0" stop-color="#ffb347" stop-opacity=".45"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset="1" stop-color="#f09a35"/></linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#sky)"/>
+  <g fill="#f6e2b5">
+    <circle cx="70" cy="50" r="1.6"/><circle cx="180" cy="28" r="1.1"/><circle cx="300" cy="62" r="1.4"/><circle cx="420" cy="30" r="1.7"/><circle cx="545" cy="55" r="1.1"/><circle cx="660" cy="26" r="1.5"/><circle cx="745" cy="90" r="1.2"/><circle cx="830" cy="40" r="1.6"/><circle cx="905" cy="105" r="1.1"/><circle cx="960" cy="35" r="1.3"/><circle cx="1215" cy="45" r="1.5"/><circle cx="1240" cy="130" r="1.1"/><circle cx="36" cy="140" r="1.2"/>
+  </g>
+  <!-- twenty-sided moon -->
+  <circle cx="1110" cy="92" r="120" fill="url(#moonglow)"/>
+  <g transform="translate(1110 92)" stroke="#7a5a2c" stroke-width="2" stroke-linejoin="round">
+    <path d="M0-56 48.5-28V28L0 56-48.5 28V-28Z" fill="#f3dca6"/>
+    <path d="M0-32 28 17H-28Z" fill="#fbecc6"/>
+    <path d="M0-56V-32M48.5-28 0-32-48.5-28M48.5-28 28 17 48.5 28M-48.5-28-28 17-48.5 28M28 17 0 56-28 17" fill="none"/>
+  </g>
+  <text x="1110" y="101" text-anchor="middle" font-family="Noto Serif, Georgia, serif" font-weight="700" font-size="19" fill="#7a5a2c">20</text>
+  <!-- hills -->
+  <path d="M0 285C180 225 330 250 520 280S850 235 1010 250 1210 235 1280 250V360H0Z" fill="#2a2030"/>
+  <path d="M0 325C220 290 420 315 640 318S1000 285 1280 305V360H0Z" fill="#17121c"/>
+  <!-- inn -->
+  <ellipse cx="950" cy="275" rx="210" ry="95" fill="url(#hearth)"/>
+  <g>
+    <path d="M1020 128h24v62h-24z" fill="#3b3038"/>
+    <path d="M1032 118c-12-14 12-22 2-38s8-20 4-32" fill="none" stroke="#b9a7a0" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
+    <path d="M860 218h200v92H860z" fill="#3a2a28"/>
+    <path d="M838 222 890 152h140l52 70Z" fill="#1f171d"/>
+    <path d="M800 246h70v64h-70z" fill="#4a3a38"/>
+    <path d="M788 250 835 208 882 250Z" fill="#1f171d"/>
+    <g fill="url(#win)">
+      <path d="M822 264h26v24h-26zM884 240h30v30h-30zM1006 240h30v30h-30z"/>
+      <path d="M940 310v-44a20 20 0 0 1 40 0v44z"/>
+      <path d="M946 182h28v22h-28z"/>
+    </g>
+    <path d="M835 264v24M822 276h26M899 240v30M884 255h30M1021 240v30M1006 255h30M960 182v22M960 246v64" stroke="#3a2a28" stroke-width="2.5"/>
+    <!-- hanging sign with a note -->
+    <path d="M1060 232h44M1096 232v10" stroke="#8a6236" stroke-width="4"/>
+    <rect x="1078" y="242" width="36" height="34" rx="4" fill="#a0620c" stroke="#e0b25e" stroke-width="2"/>
+    <ellipse cx="1092" cy="267" rx="5" ry="4" fill="#fbecc6"/><path d="M1096 267v-17l8 5" fill="none" stroke="#fbecc6" stroke-width="2.5"/>
+  </g>
+  <path d="M935 310h50l40 50H890Z" fill="#f09a35" opacity=".16"/>
+  <text x="72" y="172" font-family="Noto Serif, Georgia, serif" font-weight="700" font-size="76" fill="#fbecc6">StoneSong Inn</text>
+  <text x="76" y="218" font-family="Noto Sans, Helvetica, sans-serif" font-size="26" fill="#e0b25e">Open tools for the gaming table</text>
+</svg>

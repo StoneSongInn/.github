@@ -17,13 +17,13 @@ concurrency:
 
 jobs:
   standards:
-    uses: StoneSongInn/workflows/.github/workflows/standards.yml@1a20b4c16d0cb68e0547ee3591967306e318b769 # v0.3.0
+    uses: StoneSongInn/workflows/.github/workflows/standards.yml@7c9e162a9ad3d2692d40991f9919bdd9c53ae8c7 # v0.4.0
 
   security:
     permissions:
       contents: read
       security-events: write
-    uses: StoneSongInn/workflows/.github/workflows/security.yml@1a20b4c16d0cb68e0547ee3591967306e318b769 # v0.3.0
+    uses: StoneSongInn/workflows/.github/workflows/security.yml@7c9e162a9ad3d2692d40991f9919bdd9c53ae8c7 # v0.4.0
 
   # Keep every job above in "needs": one left out can fail unnoticed.
   passed:
